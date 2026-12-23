@@ -32,6 +32,7 @@ Project repositories will be linked after their code and documentation are ready
 ## Technical skills
 
 - **Data & ML:** Python, NumPy, Pandas, scikit-learn, statistics, data preprocessing, model evaluation, Matplotlib, Seaborn
+- **Statistical modeling:** ANOVA, ANCOVA, linear and logistic regression, generalized linear models (GLMs), time series analysis
 - **Software development:** Java, Spring Boot, JavaScript, React, HTML, CSS
 - **Databases:** SQL, PostgreSQL, MySQL
 - **Tools:** Git, GitHub, VS Code, Power BI
@@ -41,6 +42,3 @@ Project repositories will be linked after their code and documentation are ready
 - Engineering cycle in Data Science & Computer Science — FST Mohammedia, Hassan II University
 - Bachelor's degree in Computer Science Education — ESEF Oujda (2022–2025)
 
-## Current goal
-
-I'm looking for a 2027 engineering internship (S4) in Data Science, Machine Learning or AI, where I can contribute to practical data-driven projects and continue learning.
