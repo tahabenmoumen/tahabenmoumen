@@ -24,7 +24,7 @@ I'm a second-year engineering student at FST Mohammedia, Morocco, interested in 
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
-| Melbourne Housing | House-price prediction: global SVR vs. K-Means + local SVR; hyperparameter tuning and model evaluation | Python, Pandas, NumPy, scikit-learn, Matplotlib |
+| Melbourne Housing | House-price prediction: global SVR vs. K-Means + local SVR; hyperparameter tuning; best observed held-out test R² = 0.7516 (locally tuned SVRs) | Python, Pandas, NumPy, scikit-learn, Matplotlib |
 | DevBridge | Student–company recommendation system with TF-IDF, cosine similarity and logistic regression when interaction history is available | Java, JavaFX, React, PostgreSQL |
 | Edu-Connect & e-learning | School management and communication applications | HTML, CSS, PHP, MySQL |
 
@@ -32,9 +32,10 @@ Project repositories will be linked after their code and documentation are ready
 
 ## Technical skills
 
-- **Data & ML:** Python, NumPy, Pandas, scikit-learn, statistics, data preprocessing, model evaluation, Matplotlib, Seaborn
+- **Data & ML:** Python, R, NumPy, Pandas, scikit-learn, statistics, data preprocessing, model evaluation, Matplotlib, Seaborn
+- **Machine learning methods:** KNN, K-Means, SVR, Extra Trees, LightGBM
 - **Statistical modeling:** ANOVA, ANCOVA, linear and logistic regression, generalized linear models (GLMs), time series analysis
-- **Software development:** Java, Spring Boot, JavaScript, React, HTML, CSS
+- **Software development:** Java, Spring Boot, JavaScript, React, Flutter (Dart), HTML, CSS
 - **Databases:** SQL, PostgreSQL, MySQL
 - **Tools:** Git, GitHub, VS Code, Power BI
 
