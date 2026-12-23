@@ -8,6 +8,7 @@ I'm a second-year engineering student at FST Mohammedia, Morocco, interested in 
 
 **OCP Group — Industrial Data & Digitalisation Internship (July 2026)**
 
+- Developed a mobile application in Flutter (Dart) for industrial production performance monitoring and KPI visualization.
 - Explored and prepared industrial production and equipment-stoppage data.
 - Experimented with regression models, including Extra Trees and LightGBM, to estimate tonnage.
 - Evaluated model performance and identified possible improvements in validation.
