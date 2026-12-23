@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Taha Benmoumen 👋
 
-<!--
-**tahabenmoumen/tahabenmoumen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science & Computer Science Engineering Student | Aspiring Machine Learning Engineer**
 
-Here are some ideas to get you started:
+I'm a second-year engineering student at FST Mohammedia, Morocco, interested in applied machine learning, statistics and software engineering. I enjoy exploring real datasets, comparing models and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+**OCP Group — Industrial Data & Digitalisation Internship (July 2026)**
+
+- Explored and prepared industrial production and equipment-stoppage data.
+- Experimented with regression models, including Extra Trees and LightGBM, to estimate tonnage.
+- Evaluated model performance and identified possible improvements in validation.
+
+*Only a high-level summary is included. No company data, internal code or confidential documents are shared.*
+
+**Lycée Abdelmoumen — IT Internship**
+
+- Worked on digital records and school IT operations.
+- Developed educational web applications for school administration and communication.
+
+## Selected projects
+
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| Melbourne Housing | House-price prediction: global SVR vs. K-Means + local SVR; hyperparameter tuning and model evaluation | Python, Pandas, NumPy, scikit-learn, Matplotlib |
+| DevBridge | Student–company recommendation system with TF-IDF, cosine similarity and logistic regression when interaction history is available | Java, JavaFX, React, PostgreSQL |
+| Edu-Connect & e-learning | School management and communication applications | HTML, CSS, PHP, MySQL |
+
+Project repositories will be linked after their code and documentation are ready for review.
+
+## Technical skills
+
+- **Data & ML:** Python, NumPy, Pandas, scikit-learn, statistics, data preprocessing, model evaluation, Matplotlib, Seaborn
+- **Software development:** Java, Spring Boot, JavaScript, React, HTML, CSS
+- **Databases:** SQL, PostgreSQL, MySQL
+- **Tools:** Git, GitHub, VS Code, Power BI
+
+## Education
+
+- Engineering cycle in Data Science & Computer Science — FST Mohammedia, Hassan II University
+- Bachelor's degree in Computer Science Education — ESEF Oujda (2022–2025)
+
+## Current goal
+
+I'm looking for a 2027 engineering internship (S4) in Data Science, Machine Learning or AI, where I can contribute to practical data-driven projects and continue learning.
