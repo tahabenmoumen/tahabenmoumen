@@ -30,7 +30,7 @@ I'm a second-year engineering student at FST Mohammedia, Morocco, interested in 
 ## Technical skills
 
 - **Data & ML:** Python, R, NumPy, Pandas, scikit-learn, statistics, data preprocessing, model evaluation, Matplotlib, Seaborn
-- **Machine learning methods:** KNN, K-Means, SVR, Extra Trees, LightGBM
+- **Machine learning methods:** KNN, K-Means, SVR, Decision Trees, Extra Trees, XGBoost, LightGBM
 - **Statistical modeling:** ANOVA, ANCOVA, linear and logistic regression, generalized linear models (GLMs), time series analysis
 - **Software development:** Java, Spring Boot, JavaScript, React, Flutter (Dart), HTML, CSS
 - **Databases:** SQL, PostgreSQL, MySQL
