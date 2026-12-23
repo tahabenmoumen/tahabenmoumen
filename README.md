@@ -25,7 +25,7 @@ I'm a second-year engineering student at FST Mohammedia, Morocco, interested in 
 | Project | Focus | Technologies |
 | --- | --- | --- |
 | Melbourne Housing | House-price prediction: global SVR vs. K-Means + local SVR; hyperparameter tuning; best observed held-out test R² = 0.7516 (locally tuned SVRs) | Python, Pandas, NumPy, scikit-learn, Matplotlib |
-| Voice Conversion — Detective Conan (academic project) | Audio signal processing and neural autoencoders for a voice transformation project under development | Python, NumPy, TensorFlow, Keras |
+| Voice Conversion — Detective Conan | Audio signal processing and neural autoencoders for a voice transformation project under development | Python, NumPy, TensorFlow, Keras |
 | DevBridge | Student–company recommendation system with TF-IDF, cosine similarity and logistic regression when interaction history is available | Java, JavaFX, React, PostgreSQL |
 | Edu-Connect & e-learning | School management and communication applications | HTML, CSS, PHP, MySQL |
 
