@@ -22,7 +22,7 @@ I'm a second-year engineering student at FST Mohammedia, Morocco, interested in 
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
-| [Melbourne Housing](https://github.com/tahabenmoumen/melbourne-housing-svr) | Comparative study of global SVR and K-Means-based local SVR models for Melbourne house price prediction | Python, Pandas, NumPy, scikit-learn, Matplotlib |
+| [Melbourne House Price Prediction](https://github.com/tahabenmoumen/melbourne-housing-svr) | Comparative study of global SVR and K-Means-based local SVR models with hyperparameter optimization | Python, Pandas, NumPy, scikit-learn, Matplotlib |
 | Voice Conversion — Detective Conan | Audio signal processing and neural autoencoders for a voice transformation project under development | Python, NumPy, TensorFlow, Keras |
 | [DevBridge](https://github.com/tahabenmoumen/DevBridge) | Student–company recommendation system with TF-IDF, cosine similarity and logistic regression when interaction history is available | Java, JavaFX, RMI, Maven, PostgreSQL |
 | Edu-Connect & e-learning | School management and communication applications | HTML, CSS, PHP, MySQL |
